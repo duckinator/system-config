@@ -9,7 +9,7 @@ Homepage: https://github.com/duckinator/system-config
 Standards-Version: 3.9.2
 
 Package: pup-config
-Version: 14.1
+Version: 14.2
 Maintainer: Ellen Marie Dash <me@duckie.co>
 # Pre-Depends: <comma-separated list of packages>
 Depends: abcde,
@@ -20,6 +20,8 @@ Depends: abcde,
  build-essential,
  clang,
  clang-tools,
+ clang-21,
+ clang-tools-21,
  cloc,
  cpu-x,
  crun,
@@ -56,6 +58,7 @@ Depends: abcde,
  liburing-dev,
  liferea,
  lld,
+ lld-21,
  llvm,
  lshw,
  minicom,
