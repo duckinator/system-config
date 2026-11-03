@@ -9,7 +9,7 @@ Homepage: https://github.com/duckinator/system-config
 Standards-Version: 3.9.2
 
 Package: pup-config
-Version: 14.2
+Version: 14.3
 Maintainer: Ellen Marie Dash <me@duckie.co>
 # Pre-Depends: <comma-separated list of packages>
 Depends: abcde,
@@ -27,6 +27,7 @@ Depends: abcde,
  crun,
  cscope,
  curl,
+ darktable,
  ddcutil,
  devscripts,
  direwolf,
